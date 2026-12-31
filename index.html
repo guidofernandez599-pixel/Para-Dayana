@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para la Lic. Dayana 🎓 | 2027</title>
+  <meta name="description" content="El K-Drama de Dayana: Temporada 2027. Un estreno especial para celebrar tu graduación como Licenciada y Profesora." />
+
+  <!-- Google Fonts: Playfair Display (elegante/título) + Outfit (moderno/legible) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body class="page-intro">
+  <!-- Fondo nocturno estelar con destellos dorados y partículas -->
+  <div class="bg-pattern" aria-hidden="true"></div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- Toast / Globo flotante para mensajes de cada elemento -->
+  <div id="element-toast" class="element-toast" role="status" aria-live="polite" aria-hidden="true">
+    <div class="element-toast-avatar" id="toast-avatar">🎓</div>
+    <div class="element-toast-body">
+      <span class="element-toast-name" id="toast-name">Temporada 2027</span>
+      <p class="element-toast-msg" id="toast-msg"></p>
+    </div>
+    <button type="button" class="element-toast-close" id="toast-close" aria-label="Cerrar mensaje">&times;</button>
+  </div>
+
+  <!-- =========================================================
+       PANTALLA 1: BIENVENIDA (Estilo tarjeta neón K-Drama)
+       ========================================================= -->
+  <main id="welcome-screen" class="screen screen--active" aria-label="Bienvenida">
+    <div class="welcome-stage">
+      <!-- 6 elementos flotantes representativos del mundo de Dayana -->
+      <div class="orbit-elements" aria-label="Elementos del mundo de Dayana">
+        <button type="button" class="orbit-item orbit-item--1" data-element="birrete" aria-label="Birrete de graduación">
+          <img src="./assets/birrete.png" alt="Birrete de graduación" class="orbit-img" />
+          <span class="orbit-fallback" style="--item-color: #f4d35e;">🎓</span>
+          <span class="orbit-label">Licenciada</span>
+        </button>
+
+        <button type="button" class="orbit-item orbit-item--2" data-element="dorama" aria-label="Claqueta de K-Drama">
+          <img src="./assets/dorama.png" alt="Claqueta de K-Drama" class="orbit-img" />
+          <span class="orbit-fallback" style="--item-color: #ff8fab;">🎬</span>
+          <span class="orbit-label">Doramas</span>
+        </button>
+
+        <button type="button" class="orbit-item orbit-item--3" data-element="the100" aria-label="Planeta Tierra y The 100">
+          <img src="./assets/the100.png" alt="Planeta Tierra The 100" class="orbit-img" />
+          <span class="orbit-fallback" style="--item-color: #48bfe3;">🌍</span>
+          <span class="orbit-label">The 100</span>
+        </button>
+
+        <button type="button" class="orbit-item orbit-item--4" data-element="gym" aria-label="Gym y ejercicio">
+          <img src="./assets/gym.png" alt="Energía en el gym" class="orbit-img" />
+          <span class="orbit-fallback" style="--item-color: #f4d35e;">💪</span>
+          <span class="orbit-label">Gym</span>
+        </button>
+
+        <button type="button" class="orbit-item orbit-item--5" data-element="canto" aria-label="Micrófono y canto">
+          <img src="./assets/microfono.png" alt="Micrófono vintage" class="orbit-img" />
+          <span class="orbit-fallback" style="--item-color: #ff8fab;">🎤</span>
+          <span class="orbit-label">Canto</span>
+        </button>
+
+        <button type="button" class="orbit-item orbit-item--6" data-element="libros" aria-label="Libros y vocación de profesora">
+          <img src="./assets/libros.png" alt="Libros de profesora" class="orbit-img" />
+          <span class="orbit-fallback" style="--item-color: #48bfe3;">📚</span>
+          <span class="orbit-label">Profesora</span>
+        </button>
+      </div>
+
+      <!-- Tarjeta central neón -->
+      <div class="neon-card">
+        <div class="episode-badge" aria-label="Indicador de temporada y episodio">
+          <span class="episode-dot" aria-hidden="true"></span>
+          ✨ TEMPORADA 2027 • EPISODIO 01 ✨
+        </div>
+        <h1 class="neon-title">HOLA DAYANA.!!</h1>
+        <p class="neon-subtitle">
+          ¡Felicidades, Licenciada! Hay un estreno muy especial preparado para ti 🎓💖
+        </p>
+
+        <a href="./universo.html" id="enter-timeline-btn" class="magic-btn">
+          <span class="magic-btn-glow"></span>
+          <span class="magic-btn-text">DARLE PLAY AL 2027</span>
+        </a>
+
+        <p class="touch-hint">Toca cada elemento para leer un mensaje ✨</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>

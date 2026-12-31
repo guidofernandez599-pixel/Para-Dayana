@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para la Lic. Dayana 🎓 | 2027</title>
+  <meta name="description"
+    content="El K-Drama de Dayana: Temporada 2027. Estreno especial de graduación y Año Nuevo." />
+
+  <!-- Google Fonts: Playfair Display (elegante/título) + Outfit (moderno/legible) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400;1,600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body class="page-universe">
+  <!-- Fondo nocturno estelar con destellos dorados y partículas -->
+  <div class="bg-pattern" aria-hidden="true"></div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- =========================================================
+       PANTALLA 2: SU ESTRENO 2027
+       ========================================================= -->
+  <main id="universe-screen" class="screen universe-screen" aria-label="Estreno 2027 de Dayana">
+    <header class="universe-header reveal">
+      <div class="episode-badge episode-badge--header">
+        <span class="episode-dot" aria-hidden="true"></span>
+        ✨ TEMPORADA 2027 • ESTRENO OFICIAL ✨
+      </div>
+      <h1 class="universe-title">El K-Drama de Dayana: Temporada 2027</h1>
+      <p class="universe-lead">
+        Un estreno hecho para celebrar tu título de Licenciada y Profesora, tus maratones de doramas y The 100, tu
+        disciplina en el gym y la magia de tu voz.
+      </p>
+    </header>
+
+    <div class="universe-container">
+      <!-- SECCIÓN A: CARTA DE AÑO NUEVO Y GRADUACIÓN (Sobre interactivo) -->
+      <section id="sec-letter" class="universe-section reveal" aria-labelledby="letter-heading">
+        <div class="section-header">
+          <span class="section-tag">Escena 01 • Carta Especial</span>
+          <h2 id="letter-heading" class="section-title">Carta de Año Nuevo y Graduación</h2>
+          <p class="section-desc">Toca el sobre azul noche y dorado para desplegar tu carta</p>
+        </div>
+
+        <div class="envelope-wrapper">
+          <div class="envelope" id="magic-envelope" role="button" tabindex="0" aria-expanded="false"
+            aria-label="Abrir sobre con la carta de Año Nuevo y Graduación">
+            <div class="envelope-back"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-pocket"></div>
+            <div class="wax-seal" aria-hidden="true">🎓</div>
+            <span class="envelope-prompt" id="envelope-prompt">Toca para abrir 💖</span>
+          </div>
+
+          <article class="parchment-letter" id="parchment-letter" aria-hidden="true">
+            <div class="parchment-ornament">🎓 ✦ 🎬 ✦ 🌍 ✦ 🎤</div>
+            <div class="parchment-content">
+              <p>Hoolaa Mi Querida Amiga Dayana :D jeje,</p>
+              <p>
+                Antes que nada: ¡felicidades (otra vez XD), Licenciada! jeje Me alegra muchisimo ver cómo cerraste esta
+                etapa tan grande y cómo te conviertes oficialmente en Profesora jeje. Todo tu esfuerzo, esos desvelos
+                por fin dieron frutos :D .
+              </p>
+              <p>
+                Estamos por empezar el 2027, y quería regalarte este pequeño rincón hecho especialmente para ti :3.
+                Porque tienes una gran determinacion la misma que sirvio para ver completa la serie de Los 100 sin
+                descanso jeje porque la acabaste rapido, (me acuerdo) ahahah y esa disciplina de cuando estabas en el
+                gym.
+              </p>
+              <p>
+                No olvides que te quiero mucho :D, jeje ojala este nuevo año venga cargado de éxitos en tu carrera o
+                momentos divertidos con tus doramas jeje y,
+                hahah y haber si vuelves a cantar como antes. ¡Que tu 2027 sea uno de tus mejores años!
+              </p>
+              <p>
+                Feliz Año Nuevo !!!, Profe Dayana jeje
+              </p>
+              <p class="letter-signature">
+                Con mucho cariño, Guido :D
+              </p>
+            </div>
+            <button type="button" class="close-letter-btn" id="close-letter-btn">Guardar carta en el sobre</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECCIÓN B: TU PERFIL DE PROTAGONISTA 2027 (Mini test interactivo) -->
+      <section id="sec-quiz" class="universe-section reveal" aria-labelledby="quiz-heading">
+        <div class="section-header">
+          <span class="section-tag">Escena 02 • Casting de Temporada</span>
+          <h2 id="quiz-heading" class="section-title">Tu Perfil de Protagonista 2027</h2>
+          <p class="section-desc">3 preguntas rápidas para descubrir tu pronóstico estelar</p>
+        </div>
+
+        <div class="glass-card quiz-card">
+          <div class="drama-showcase">
+            <div class="drama-slate-display" aria-hidden="true">
+              <span>EP. 01</span><span class="slate-sep">•</span><span>PROFE DAYANA</span><span
+                class="slate-sep">•</span><span>2027</span>
+            </div>
+            <p class="drama-showcase-quote">
+              «Cámaras listas. Analizando tu energía de K-Drama, supervivencia nivel The 100 y vocación de
+              Licenciada...»
+            </p>
+          </div>
+
+          <form id="timeline-quiz-form" class="quiz-form">
+            <fieldset class="quiz-question">
+              <legend>1. Si tu 2027 fuera el guion de un K-Drama, ¿qué escena no puede faltar?</legend>
+              <div class="quiz-options">
+                <label class="quiz-option">
+                  <input type="radio" name="q1" value="ost" required />
+                  <span>Un plot twist épico con lluvia de estrellas y un OST inolvidable de fondo</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q1" value="triumph" />
+                  <span>El momento en que todos aplauden tu esfuerzo como nueva Licenciada y Profe</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q1" value="cozy" />
+                  <span>Tardes de paz, café calientito y capítulos que te saquen mil sonrisas</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+              <legend>2. Llegas al planeta de The 100 en pleno 2027. ¿Cuál es tu estrategia de supervivencia?</legend>
+              <div class="quiz-options">
+                <label class="quiz-option">
+                  <input type="radio" name="q2" value="marathon" required />
+                  <span>Resistencia absoluta: si sobreviví a la maratón completa sin descanso, puedo con todo</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q2" value="leader" />
+                  <span>Tomar el liderazgo con calma, corazón y sabiduría de Profesora</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q2" value="team" />
+                  <span>Cuidar a los míos con lealtad y recordar siempre: «May we meet again»</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+              <legend>3. ¿Cómo recargas tu energía en esta nueva temporada?</legend>
+              <div class="quiz-options">
+                <label class="quiz-option">
+                  <input type="radio" name="q3" value="gym" required />
+                  <span>Volviendo con todo al gym para sentir esa fuerza imparable</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q3" value="sing" />
+                  <span>Agarrando el micrófono para cantar con el corazón como antes</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q3" value="combo" />
+                  <span>Entrenando fuerte, cantando mis temas favoritos e inspirando en el aula</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="magic-btn magic-btn--small">
+              <span class="magic-btn-glow"></span>
+              <span class="magic-btn-text">Ver mi pronóstico 2027 ✨</span>
+            </button>
+          </form>
+
+          <div id="quiz-result" class="quiz-result" hidden>
+            <div class="quiz-result-icon">🎓🎬🌍</div>
+            <div class="quiz-result-meter">RATING ESTELAR: 100 / 100</div>
+            <h3 class="quiz-result-title" id="quiz-result-title">Protagonista Indiscutible</h3>
+            <p id="quiz-result-text" class="quiz-result-text"></p>
+            <button type="button" id="quiz-reset-btn" class="secondary-btn">Volver a intentar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN C: FRASCO DE DESEOS Y FRASES -->
+      <section id="sec-jar" class="universe-section reveal" aria-labelledby="jar-heading">
+        <div class="section-header">
+          <span class="section-tag">Escena 03 • Frasco de Estrellas</span>
+          <h2 id="jar-heading" class="section-title">Frasco de Deseos y Frases</h2>
+          <p class="section-desc">Toca el frasco luminoso para sacar un deseo o frase especial del 2027</p>
+        </div>
+
+        <div class="jar-stage">
+          <button type="button" id="wish-jar-btn" class="wish-jar" aria-label="Sacar un deseo del frasco">
+            <svg viewBox="0 0 180 230" class="jar-svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="jarGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#48bfe3" stop-opacity="0.32" />
+                  <stop offset="50%" stop-color="#ff8fab" stop-opacity="0.16" />
+                  <stop offset="100%" stop-color="#f4d35e" stop-opacity="0.28" />
+                </linearGradient>
+                <linearGradient id="jarLid" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#b5891b" />
+                  <stop offset="50%" stop-color="#f4d35e" />
+                  <stop offset="100%" stop-color="#b5891b" />
+                </linearGradient>
+                <radialGradient id="jarGlow" cx="50%" cy="55%" r="50%">
+                  <stop offset="0%" stop-color="#f4d35e" stop-opacity="0.45" />
+                  <stop offset="60%" stop-color="#48bfe3" stop-opacity="0.22" />
+                  <stop offset="100%" stop-color="#0b1021" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <circle cx="90" cy="130" r="72" fill="url(#jarGlow)" />
+              <!-- Tapa dorada del frasco -->
+              <rect x="52" y="16" width="76" height="16" rx="6" fill="url(#jarLid)" />
+              <rect x="60" y="32" width="60" height="8" rx="3" fill="#ff8fab" opacity="0.75" />
+              <!-- Cuerpo del frasco -->
+              <path d="M46 42 Q34 52 34 74 L34 182 Q34 206 58 206 L122 206 Q146 206 146 182 L146 74 Q146 52 134 42 Z"
+                fill="url(#jarGlass)" stroke="#f4d35e" stroke-width="2.2" stroke-opacity="0.85" />
+              <!-- Reflejo de cristal -->
+              <path d="M50 72 L50 176" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.35" />
+              <!-- Papelitos de deseos dentro -->
+              <rect x="56" y="152" width="28" height="15" rx="3" fill="#f4d35e" opacity="0.9"
+                transform="rotate(-12 70 159)" />
+              <rect x="92" y="156" width="30" height="15" rx="3" fill="#ff8fab" opacity="0.9"
+                transform="rotate(14 107 163)" />
+              <rect x="70" y="128" width="28" height="15" rx="3" fill="#48bfe3" opacity="0.9"
+                transform="rotate(5 84 135)" />
+              <rect x="100" y="122" width="25" height="14" rx="3" fill="#ffe599" opacity="0.88"
+                transform="rotate(-18 112 129)" />
+              <rect x="54" y="114" width="24" height="14" rx="3" fill="#ff8fab" opacity="0.84"
+                transform="rotate(18 66 121)" />
+              <!-- Destellos -->
+              <text x="82" y="92" font-size="18" fill="#f4d35e">✦</text>
+              <text x="112" y="106" font-size="13" fill="#ff8fab">💖</text>
+              <text x="58" y="96" font-size="13" fill="#48bfe3">★</text>
+            </svg>
+            <span class="jar-tap-label">Toca el frasco ✨</span>
+          </button>
+
+          <div id="wish-note" class="wish-note" aria-live="polite">
+            <span class="wish-note-badge" id="wish-note-source">Deseo 00 • Temporada 2027</span>
+            <p id="wish-note-text" class="wish-note-text">
+              Toca el frasco para sacar tu primer deseo o frase especial para este 2027 🎓✨
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN D: REPRODUCTOR "OST DEL 2027" ESTILO SPOTIFY -->
+      <section id="sec-player" class="universe-section reveal" aria-labelledby="player-heading">
+        <div class="section-header">
+          <span class="section-tag">Escena 04 • Banda Sonora</span>
+          <h2 id="player-heading" class="section-title">OST del 2027</h2>
+          <p class="section-desc">Dale play a la canción oficial de tu estreno</p>
+        </div>
+
+        <div class="spotify-card">
+          <div class="spotify-cover-wrap">
+            <img src="./assets/portada.jpg" alt="Portada OST de Graduación 2027" class="spotify-cover"
+              id="player-cover" />
+            <div class="spotify-cover-fallback" id="player-cover-fallback" aria-hidden="true">
+              <div class="vinyl-disc">
+                <span>🎓</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="spotify-info">
+            <div class="spotify-meta">
+              <span class="spotify-pill">NOW PLAYING • TEMPORADA 2027</span>
+              <h3 class="spotify-title" id="track-title">OST de Graduación - 2027</h3>
+              <p class="spotify-artist" id="track-artist">Para la Lic. Dayana • Banda Sonora Oficial</p>
+            </div>
+
+            <div class="spotify-progress-wrap">
+              <div class="spotify-progress-bar" id="progress-bar" role="slider" aria-label="Progreso de la canción"
+                aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                <div class="spotify-progress-fill" id="progress-fill"></div>
+              </div>
+              <div class="spotify-times">
+                <span id="current-time">0:00</span>
+                <span id="duration-time">0:00</span>
+              </div>
+            </div>
+
+            <div class="spotify-controls">
+              <button type="button" id="play-pause-btn" class="spotify-play-btn"
+                aria-label="Reproducir o pausar música">
+                <span id="play-icon">▶</span>
+              </button>
+              <span class="spotify-status" id="audio-status">Lista para sonar ✨</span>
+            </div>
+          </div>
+
+          <audio id="bg-audio" src="./assets/cancion.mp3" preload="metadata"></audio>
+        </div>
+      </section>
+
+      <!-- SECCIÓN E: SUS FACETAS FAVORITAS (Flip Cards) -->
+      <section id="sec-worlds" class="universe-section reveal" aria-labelledby="worlds-heading">
+        <div class="section-header">
+          <span class="section-tag">Escena 05 • Reparto Estelar</span>
+          <h2 id="worlds-heading" class="section-title">Tus Facetas Favoritas</h2>
+          <p class="section-desc">Toca cada tarjeta para descubrir un mensaje para tu 2027</p>
+        </div>
+
+        <div class="flip-grid">
+          <div class="flip-card" role="button" tabindex="0" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front flip-front--grad">
+                <span class="flip-emoji">🎓</span>
+                <h3>Licenciada &amp; Profe</h3>
+                <span class="flip-hint">Toca para voltear</span>
+              </div>
+              <div class="flip-card-back">
+                <h3>Licenciada &amp; Profe 🎓</h3>
+                <p>
+                  Tu título es la prueba de todo tu esfuerzo y corazón. En 2027 vas a brillar en cada aula, inspirando a
+                  tus alumnos y cumpliendo cada meta profesional que te propongas.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card" role="button" tabindex="0" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front flip-front--drama">
+                <span class="flip-emoji">🎬</span>
+                <h3>Mundo Doramas</h3>
+                <span class="flip-hint">Toca para voltear</span>
+              </div>
+              <div class="flip-card-back">
+                <h3>Mundo Doramas 🎬</h3>
+                <p>
+                  Que tu 2027 se sienta como el mejor K-Drama: lleno de emociones bonitas, risas, sorpresas inolvidables
+                  y finales felices en cada capítulo de tu año.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card" role="button" tabindex="0" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front flip-front--the100">
+                <span class="flip-emoji">🌍</span>
+                <h3>Fan de The 100</h3>
+                <span class="flip-hint">Toca para voltear</span>
+              </div>
+              <div class="flip-card-back">
+                <h3>Fan de The 100 🌍</h3>
+                <p>
+                  Si sobreviviste a ver Los 100 completa sin descanso, ninguna meta de este 2027 podrá contigo. Fuerza,
+                  valentía y «May we meet again» en cada gran aventura.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card" role="button" tabindex="0" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front flip-front--gym">
+                <span class="flip-emoji">💪🎤</span>
+                <h3>Gym &amp; Canto</h3>
+                <span class="flip-hint">Toca para voltear</span>
+              </div>
+              <div class="flip-card-back">
+                <h3>Gym &amp; Canto 💪🎤</h3>
+                <p>
+                  Que el 2027 te regale la energía para volver con todo al ejercicio y las mejores melodías para que
+                  vuelvas a cantar con el corazón como tanto te gusta.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="universe-footer">
+      <p>Temporada 2027 • Hecho especialmente para la Lic. Dayana 🎓💖</p>
+    </footer>
+  </main>
+
+  <!-- Botones flotantes discretos -->
+  <div class="floating-controls" id="floating-controls">
+    <button type="button" id="float-music-btn" class="float-btn" aria-label="Reproducir o pausar música" title="Música">
+      🎵
+    </button>
+    <button type="button" id="float-top-btn" class="float-btn" aria-label="Subir arriba" title="Subir">
+      ⬆
+    </button>
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
